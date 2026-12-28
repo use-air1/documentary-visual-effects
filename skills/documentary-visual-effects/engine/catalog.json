@@ -1,0 +1,830 @@
+[
+  {
+    "id": "slow-push",
+    "category": "camera",
+    "use": "Draw attention to a detail gradually",
+    "avoid": "Avoid constant zoom or cropped evidence.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "slow-pull",
+    "category": "camera",
+    "use": "Reveal wider context after a detail",
+    "avoid": "Avoid revealing empty space with no story significance.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "detail-punch",
+    "category": "camera",
+    "use": "Short emphasis on a verified detail",
+    "avoid": "Avoid abrupt zoom into unreadable source.",
+    "intensity": 0.45,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "context-reveal",
+    "category": "camera",
+    "use": "Show a detail then reveal its surroundings",
+    "avoid": "Avoid misleading framing or fake spatial continuity.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "pan-left",
+    "category": "camera",
+    "use": "Explore a wide image leftwards",
+    "avoid": "Avoid cropping a meaningful subject.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "pan-right",
+    "category": "camera",
+    "use": "Explore a wide image rightwards",
+    "avoid": "Avoid endless lateral drift.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "tilt-up",
+    "category": "camera",
+    "use": "Reveal vertical scale or architecture",
+    "avoid": "Avoid fake tilt implying original camera movement.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "tilt-down",
+    "category": "camera",
+    "use": "Lead downward to a detail",
+    "avoid": "Avoid clipping evidence or faces.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "diagonal-rostrum",
+    "category": "camera",
+    "use": "Trace an archive image diagonally",
+    "avoid": "Avoid movement without an intended destination.",
+    "intensity": 0.55,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "ken-burns",
+    "category": "camera",
+    "use": "Combine slow zoom and controlled lateral framing",
+    "avoid": "Avoid repeating the same path on consecutive shots.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "breathing-camera",
+    "category": "camera",
+    "use": "Almost imperceptible focal scale drift",
+    "avoid": "Avoid footage with already significant movement.",
+    "intensity": 0.45,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "handheld-drift",
+    "category": "camera",
+    "use": "Smooth band-limited microshake on recreated material",
+    "avoid": "Avoid fabricated camera movement in evidentiary clips.",
+    "intensity": 0.6,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "impact-settle",
+    "category": "camera",
+    "use": "Short decaying physical settle after an editorial impact",
+    "avoid": "Avoid on interview, maps, or static evidence.",
+    "intensity": 0.45,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "whip-reframe",
+    "category": "camera",
+    "use": "Connect rapid motion to a new framing",
+    "avoid": "Avoid on somber beats and dense text.",
+    "intensity": 0.5,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "parallax-track",
+    "category": "depth",
+    "use": "Horizontal translation across real separated alpha layers",
+    "avoid": "Avoid treating a flat photo as recovered depth.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "parallax-rise",
+    "category": "depth",
+    "use": "Reveal background while foreground shifts more",
+    "avoid": "Avoid uncovered edges or implausible depth.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "parallax-dolly",
+    "category": "depth",
+    "use": "Approach a scene with depth-dependent scale",
+    "avoid": "Avoid fake geometry or shadows.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "parallax-orbit",
+    "category": "depth",
+    "use": "Arc-like lateral movement with depth ordering",
+    "avoid": "Avoid claiming true 3D from flat cards.",
+    "intensity": 0.6,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "parallax-pullback",
+    "category": "depth",
+    "use": "Reveal layered foreground/background relationship",
+    "avoid": "Avoid scaling tiny details unreadably.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "rack-focus",
+    "category": "depth",
+    "use": "Shift focus between separate foreground and background",
+    "avoid": "Avoid obscuring facts before they are read.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "hard-cut",
+    "category": "cut",
+    "use": "Default clean editorial transition",
+    "avoid": "Do not add unnecessary treatment.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "match-geometry",
+    "category": "cut",
+    "use": "Hard cut on deliberately aligned shape or framing",
+    "avoid": "Not a match without actual aligned media; compare last and first frame.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "match-action",
+    "category": "cut",
+    "use": "Cut through continuous direction or motion phase",
+    "avoid": "Require actual action correspondence and trim handles, never use arbitrary clips.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "match-color",
+    "category": "cut",
+    "use": "Bridge related imagery with genuinely dominant palette correspondence",
+    "avoid": "Avoid suggesting causality just through color.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "exclusion-dissolve",
+    "category": "transition",
+    "use": "Rare, deliberately motivated exclusion blend (A+B\u22122AB); unlike a plain dissolve.",
+    "avoid": "Avoid overused or bright flashing transitions; keep rare.",
+    "intensity": 0.55,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "light-leak-cut",
+    "category": "transition",
+    "use": "Brief warm optical leak over a hard cut, only at a motivated scene boundary",
+    "avoid": "Avoid decorative flashes, fake archive age, and repeated light leaks.",
+    "intensity": 0.5,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "warm-grade",
+    "category": "treatment",
+    "use": "Gently unify palette across original designed assets",
+    "avoid": "Keep evidence colors truthful.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "cool-grade",
+    "category": "treatment",
+    "use": "Create cooler restrained context",
+    "avoid": "Keep meaningful colors native.",
+    "intensity": 0.5,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "monochrome",
+    "category": "treatment",
+    "use": "Remove distracting chroma if evidence permits",
+    "avoid": "Do not conceal essential color information.",
+    "intensity": 0.8,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "sepia",
+    "category": "treatment",
+    "use": "Warm a reconstructed historical graphic",
+    "avoid": "Do not present artificial age as proof.",
+    "intensity": 0.45,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "contrast",
+    "category": "treatment",
+    "use": "Improve flat source readability",
+    "avoid": "Avoid crushed blacks or clipped whites.",
+    "intensity": 0.5,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "soft-highlight",
+    "category": "treatment",
+    "use": "Roll off bright display tones",
+    "avoid": "Avoid hiding highlights that carry evidence.",
+    "intensity": 0.6,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "shadow-lift",
+    "category": "treatment",
+    "use": "Lift dark picture information mildly",
+    "avoid": "Do not invent recovered detail.",
+    "intensity": 0.6,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "vignette",
+    "category": "treatment",
+    "use": "Direct peripheral attention softly",
+    "avoid": "Avoid blocking faces or scores.",
+    "intensity": 0.6,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "film-grain",
+    "category": "treatment",
+    "use": "Unify tactile illustrations",
+    "avoid": "Avoid heavy noisy texture over evidence.",
+    "intensity": 0.5,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "light-leak-overlay",
+    "category": "treatment",
+    "use": "Motivated soft light entering and leaving frame",
+    "avoid": "Avoid needless moving lights or shadows.",
+    "intensity": 0.45,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "edge-fog",
+    "category": "treatment",
+    "use": "Tiny atmospheric edge haze on designed scene",
+    "avoid": "Avoid falsifying weather or smoke.",
+    "intensity": 0.5,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "soft-focus",
+    "category": "treatment",
+    "use": "Subtle optical softness for a reconstructed context",
+    "avoid": "Avoid blur in informational details.",
+    "intensity": 0.5,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "selective-focus",
+    "category": "treatment",
+    "use": "Defocus periphery while maintaining core detail",
+    "avoid": "Avoid artificial blurred source detail.",
+    "intensity": 0.6,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "spotlight",
+    "category": "treatment",
+    "use": "Dim outside a region of interest subtly",
+    "avoid": "Avoid making the treatment look like evidence tampering.",
+    "intensity": 0.55,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "halftone-print",
+    "category": "treatment",
+    "use": "Printed editorial texture for illustrations",
+    "avoid": "Avoid degrading real photographic or text evidence.",
+    "intensity": 0.55,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "detail-sharpen",
+    "category": "treatment",
+    "use": "Mild edge acuity in original or correctly sourced media",
+    "avoid": "Never imply new detail was recovered.",
+    "intensity": 0.5,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "letterbox",
+    "category": "layout",
+    "use": "Compose intended wide cinematic frame",
+    "avoid": "Avoid blocking source captions or changing footage geometry.",
+    "intensity": 0.7,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "split-compare",
+    "category": "layout",
+    "use": "Simultaneous two-panel evidence comparison",
+    "avoid": "Use equivalent chronology and framing; no unequal scales.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "reveal-compare",
+    "category": "layout",
+    "use": "Drag-like before/after reveal for aligned evidence",
+    "avoid": "Require matching alignment and honest descriptions.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "picture-in-picture",
+    "category": "layout",
+    "use": "Keep context while showing source detail",
+    "avoid": "Avoid covering action or important data.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "crop-detail",
+    "category": "layout",
+    "use": "Isolate relevant source detail",
+    "avoid": "Retain uncropped version and disclose crop where needed.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "freeze-hold",
+    "category": "time",
+    "use": "Hold an action for annotation then resume",
+    "avoid": "Do not present a freeze as continuous footage.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "slow-motion",
+    "category": "time",
+    "use": "Slow source playback (frame repeat, not optical flow)",
+    "avoid": "Use genuine high frame rate when needed; do not distort chronology.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "speed-up",
+    "category": "time",
+    "use": "Compress nonessential intervals (source end held if short)",
+    "avoid": "Do not hide significant intervening action.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "speed-ramp",
+    "category": "time",
+    "use": "Smoothly vary sampling speed from slow to fast and slow",
+    "avoid": "Avoid fake motion interpolation or distorted sequence interpretation.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "reverse-replay",
+    "category": "time",
+    "use": "Replay movement backwards in an explicitly labeled analysis",
+    "avoid": "Never pass reversed footage as original chronology.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "deadpan-punch",
+    "category": "editorial",
+    "use": "Snap in slightly after a comic contradiction and sit on the detail.",
+    "avoid": "Do not manufacture a reaction or punch in on tragedy.",
+    "intensity": 0.7,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "delayed-reveal",
+    "category": "editorial",
+    "use": "Hold the tight framing, then pull out to expose missing context.",
+    "avoid": "The surprise must exist in the actual image.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "isolation-push",
+    "category": "editorial",
+    "use": "Approach a subject as peripheral saturation and brightness recede.",
+    "avoid": "Do not conceal contradictory evidence or dramatize testimony.",
+    "intensity": 0.45,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "negative-space-expand",
+    "category": "editorial",
+    "use": "Pull a separately cut-out subject away within a real layered composition.",
+    "avoid": "Use only an authored reconstruction or transparent subject on authentic backing.",
+    "intensity": 0.8,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "background-fallaway",
+    "category": "editorial",
+    "use": "Separate an aligned subject from a receding background to express isolation.",
+    "avoid": "Never present the composited scene as unmodified archival footage.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "selective-color",
+    "category": "editorial",
+    "use": "Quietly reduce surrounding chroma while retaining a meaningful anchored area.",
+    "avoid": "Do not obscure meaningful color-coded information.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "freeze-detail",
+    "category": "editorial",
+    "use": "Freeze a moving source and then spotlight the relevant detail.",
+    "avoid": "Clearly identify held footage; no fabricated timing.",
+    "intensity": 0.6,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "awkward-hold",
+    "category": "editorial",
+    "use": "Hold a real reaction for an editorial beat, then continue source playback.",
+    "avoid": "Do not extend a real person's reaction to misrepresent what happened.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "evidence-loupe",
+    "category": "editorial",
+    "use": "Magnify a small anchored source detail in an inset while retaining the full source.",
+    "avoid": "Crop must remain faithful to source pixels; no invented detail.",
+    "intensity": 0.7,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "ink-highlight",
+    "category": "editorial",
+    "use": "Brush a small translucent irregular ink mark across a chosen document region.",
+    "avoid": "Use only on a verified region; preserve legibility and source.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "registered-overlay",
+    "category": "editorial",
+    "use": "Ghost second source over a spatially registered first image for then/now comparison.",
+    "avoid": "Requires matching framing, independently dated sources, and honest labels in edit.",
+    "intensity": 0.7,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "stepped-paper",
+    "category": "editorial",
+    "use": "Hold an authored cutout in discrete poses while camera drifts continuously.",
+    "avoid": "Only on designed layers, not authentic footage that should retain motion.",
+    "intensity": 0.6,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "redaction-peel",
+    "category": "editorial",
+    "use": "Uncover an explicitly illustrated redaction bar over a supplied image region.",
+    "avoid": "Never fabricate supposedly leaked information or alter genuine redacted evidence.",
+    "intensity": 0.8,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "evidence-card-stack",
+    "category": "editorial",
+    "use": "Reveal individually supplied paper/photo layers one-by-one with restrained offset.",
+    "avoid": "Use real sourced cards and no fabricated headlines or credentials.",
+    "intensity": 0.7,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "smash-cut-irony",
+    "category": "editorial",
+    "use": "Hard cut on an intentional claim/counterexample pairing; timing and actual media supply the joke.",
+    "avoid": "Require relevant, accurately contextualized clips; never manufacture causation.",
+    "intensity": 0.65,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "point-callout",
+    "category": "annotation",
+    "use": "Direct attention to a verified location with a restrained ring",
+    "avoid": "Do not mark a guessed object or location.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "leader-callout",
+    "category": "annotation",
+    "use": "Connect a precise location to nearby free space",
+    "avoid": "Do not obscure the source or create an inferred connection.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "evidence-link",
+    "category": "annotation",
+    "use": "Draw an explicit relationship across verified source locations",
+    "avoid": "A link implies a relationship; verify it and explain it.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "route-trace",
+    "category": "annotation",
+    "use": "Progressively draw a supplied route across a map",
+    "avoid": "Never invent geography, intermediate waypoints or a route.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "route-progress",
+    "category": "annotation",
+    "use": "Show movement along a supplied route with context retained",
+    "avoid": "Progress is illustrative unless timed by actual evidence.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "polygon-highlight",
+    "category": "annotation",
+    "use": "Outline and tint a verified area on a map or diagram",
+    "avoid": "Avoid guessed territorial boundaries.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "region-bracket",
+    "category": "annotation",
+    "use": "Bracket an exact document line, object or value",
+    "avoid": "Do not imply unseen content proves a claim.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "measurement-span",
+    "category": "annotation",
+    "use": "Show the span between two specified points",
+    "avoid": "This does not calculate real distance; avoid unlabeled scale claims.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "tracked-crop",
+    "category": "analysis",
+    "use": "Follow an explicitly keyframed subject with a protective crop",
+    "avoid": "Review the supplied track against every frame; no automatic tracking.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "tracked-marker",
+    "category": "analysis",
+    "use": "Keep a marker attached to user-specified subject coordinates",
+    "avoid": "Do not use a guessed track or obscure the subject.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "tracked-privacy-blur",
+    "category": "analysis",
+    "use": "Obscure a region following supplied coordinates",
+    "avoid": "Not guaranteed anonymization; use opaque masking when privacy is critical.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "privacy-pixelate",
+    "category": "analysis",
+    "use": "Pixelate specified identifying details",
+    "avoid": "Not guaranteed irreversible anonymization; verify each frame or use opaque cover.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "silhouette-reveal",
+    "category": "composition",
+    "use": "Gradually reveal supplied isolated foreground detail",
+    "avoid": "Mask must be aligned; avoid fabricated subject outlines.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "mask-focus",
+    "category": "composition",
+    "use": "Keep verified masked subject clear while dimming surroundings",
+    "avoid": "Not a depth map; never invent missing source pixels.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "mask-outline",
+    "category": "annotation",
+    "use": "Trace supplied subject boundary without changing its content",
+    "avoid": "Do not present a guessed outline as evidence.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "layered-depth-reveal",
+    "category": "composition",
+    "use": "Reveal independently supplied scene layers in order",
+    "avoid": "Requires genuine separated layers and opaque backing.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "archival-matte",
+    "category": "archival",
+    "use": "Give archival material a quiet neutral picture frame",
+    "avoid": "Keep original source aspect and do not crop evidence unintentionally.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "contact-sheet",
+    "category": "composition",
+    "use": "Display multiple source images together without transitions",
+    "avoid": "Comparisons must carry dates and credits outside this renderer.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "side-by-side-fit",
+    "category": "comparison",
+    "use": "Show two full canvases side by side for visual comparison",
+    "avoid": "Align scales or state differences; do not manufacture equivalence.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "difference-inspection",
+    "category": "comparison",
+    "use": "Tint differing pixels between pre-registered images",
+    "avoid": "Differences can reflect lighting, compression or registration; not change detection proof.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "comparison-flicker",
+    "category": "comparison",
+    "use": "Slowly alternate aligned source views for visual inspection",
+    "avoid": "Do not present flicker as objective verification; avoid on sensitive footage.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "temporal-echo",
+    "category": "analysis",
+    "use": "Overlay faint earlier source frames for illustrative motion study",
+    "avoid": "Clearly label as illustrative; not a faithful record of simultaneous positions.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "action-trail",
+    "category": "analysis",
+    "use": "Draw the recent section of a supplied trajectory",
+    "avoid": "Use measured or clearly illustrative coordinates, never guessed tracking.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "horizon-level",
+    "category": "camera",
+    "use": "Correct a manually specified horizon tilt with protective overscan",
+    "avoid": "Do not imply altered camera angle is original framing.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  },
+  {
+    "id": "document-scroll",
+    "category": "camera",
+    "use": "Read down an explicitly selected document window",
+    "avoid": "Ensure important source text stays legible and uncropped.",
+    "intensity": 0.75,
+    "duration": 3,
+    "easing": "smooth"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "name": "documentary-visual-effects",
+  "version": "1.3.0",
+  "description": "92 curated documentary visual effects, frame-audited at 24fps in landscape and portrait with hardened real-media inputs and atomic output.",
+  "author": {
+    "name": "Muhammad Uzair"
+  },
+  "license": "MIT"
+}

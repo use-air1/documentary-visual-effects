@@ -1,0 +1,830 @@
+[
+  {
+    "id": "slow-push",
+    "start": 0.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "slow-pull",
+    "start": 2.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "detail-punch",
+    "start": 5.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "context-reveal",
+    "start": 7.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "pan-left",
+    "start": 10.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "pan-right",
+    "start": 12.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "tilt-up",
+    "start": 15.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "tilt-down",
+    "start": 17.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "diagonal-rostrum",
+    "start": 20.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "ken-burns",
+    "start": 22.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "breathing-camera",
+    "start": 25.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "handheld-drift",
+    "start": 27.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "impact-settle",
+    "start": 30.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "whip-reframe",
+    "start": 32.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "parallax-track",
+    "start": 35.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "parallax-rise",
+    "start": 37.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "parallax-dolly",
+    "start": 40.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "parallax-orbit",
+    "start": 42.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "parallax-pullback",
+    "start": 45.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "rack-focus",
+    "start": 47.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "hard-cut",
+    "start": 50.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "match-geometry",
+    "start": 52.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "match-action",
+    "start": 55.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "match-color",
+    "start": 57.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "exclusion-dissolve",
+    "start": 60.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "light-leak-cut",
+    "start": 62.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "warm-grade",
+    "start": 65.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "cool-grade",
+    "start": 67.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "monochrome",
+    "start": 70.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "sepia",
+    "start": 72.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "contrast",
+    "start": 75.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "soft-highlight",
+    "start": 77.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "shadow-lift",
+    "start": 80.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "vignette",
+    "start": 82.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "film-grain",
+    "start": 85.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "light-leak-overlay",
+    "start": 87.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "edge-fog",
+    "start": 90.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "soft-focus",
+    "start": 92.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "selective-focus",
+    "start": 95.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "spotlight",
+    "start": 97.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "halftone-print",
+    "start": 100.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "detail-sharpen",
+    "start": 102.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "letterbox",
+    "start": 105.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "split-compare",
+    "start": 107.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "reveal-compare",
+    "start": 110.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "picture-in-picture",
+    "start": 112.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "crop-detail",
+    "start": 115.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "freeze-hold",
+    "start": 117.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "slow-motion",
+    "start": 120.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "speed-up",
+    "start": 122.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "speed-ramp",
+    "start": 125.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "reverse-replay",
+    "start": 127.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "deadpan-punch",
+    "start": 130.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "delayed-reveal",
+    "start": 132.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "isolation-push",
+    "start": 135.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "negative-space-expand",
+    "start": 137.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "background-fallaway",
+    "start": 140.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "selective-color",
+    "start": 142.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "freeze-detail",
+    "start": 145.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "awkward-hold",
+    "start": 147.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "evidence-loupe",
+    "start": 150.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "ink-highlight",
+    "start": 152.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "registered-overlay",
+    "start": 155.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "stepped-paper",
+    "start": 157.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "redaction-peel",
+    "start": 160.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "evidence-card-stack",
+    "start": 162.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "smash-cut-irony",
+    "start": 165.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "point-callout",
+    "start": 167.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "leader-callout",
+    "start": 170.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "evidence-link",
+    "start": 172.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "route-trace",
+    "start": 175.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "route-progress",
+    "start": 177.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "polygon-highlight",
+    "start": 180.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "region-bracket",
+    "start": 182.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "measurement-span",
+    "start": 185.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "tracked-crop",
+    "start": 187.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "tracked-marker",
+    "start": 190.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "tracked-privacy-blur",
+    "start": 192.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "privacy-pixelate",
+    "start": 195.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "silhouette-reveal",
+    "start": 197.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "mask-focus",
+    "start": 200.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "mask-outline",
+    "start": 202.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "layered-depth-reveal",
+    "start": 205.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "archival-matte",
+    "start": 207.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "contact-sheet",
+    "start": 210.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "side-by-side-fit",
+    "start": 212.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "difference-inspection",
+    "start": 215.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "comparison-flicker",
+    "start": 217.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "temporal-echo",
+    "start": 220.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "action-trail",
+    "start": 222.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "horizon-level",
+    "start": 225.0,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  },
+  {
+    "id": "document-scroll",
+    "start": 227.5,
+    "duration": 2.5,
+    "frames": 60,
+    "width": 640,
+    "height": 360,
+    "fps": 24
+  }
+]

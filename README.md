@@ -1,3 +1,9 @@
-# Documentary Visual Effects
+# Documentary Visual Effects 1.3.0
+Standalone visual-only companion plugin, GitHub-ready source and editable renderer: 92 executable techniques. No text animation. Version 1.2 adds 25 practical annotation, analysis, archival, masking and comparison operations while preserving all 67 v1.1 IDs. Version 1.1 removes 17 dated transitions, adds 15 emotional/investigative editorial effects, and teaches 11 semantic editorial recipes. Hard and match cuts remain; the requested specialty exclusion blend and light-leak hard cut remain. Existing documentary plugins and the separate text kit are untouched.
 
-Repository initialized for the validated source release.
+Upload this ZIP as a plugin or extract and use a local marketplace in Codex. For Claude Code use `claude --plugin-dir path/to/plugin`. The skills folder is self-contained for hosts supporting standalone skills. Read `skills/documentary-visual-effects/engine/EDITORIAL.md` before selecting effects and `engine/README.md` to render. The companion preview MP4 indexes effects in catalog order, 2.5 seconds each, 640×360 at 24fps. Production can render 1080p at 24fps+; preview art is illustrative, not factual footage. 
+
+Previous version remains available; 1.3 retains 1.1’s decision to remove the listed old CLI IDs. The excluded presets are cross-dissolve, linear-light-dissolve, dip-black, dip-white, difference-dissolve, luma-dissolve, soft-wipe, vertical-wipe, diagonal-wipe, iris-reveal, occlusion-wipe, push-slide, cross-zoom, defocus-dissolve, film-burn, paper-edge and film-strip. Use a purposeful cut or evidence comparison instead.
+
+## v1.3 reliability pass
+All 92 existing curated IDs retained; no novelty padding. Hardened input guards, real source frame timing (short clips hold their last frame rather than silently stretching), freeze/resume, aligned layers, output-source collision prevention, atomic output, adjustable evidence loupe placement, perpendicular measurement ticks and document-scroll viewport. Run the reproducible all-frame regression test from the engine folder: `python test_frames.py --report frame-qa.json --workers 3`. Read VALIDATION.md for the tested matrix and meaningful limitations.

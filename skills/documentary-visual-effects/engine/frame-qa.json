@@ -1,0 +1,2414 @@
+{
+  "preset_count": 92,
+  "aspects": [
+    [
+      320,
+      180
+    ],
+    [
+      180,
+      320
+    ]
+  ],
+  "fps": 24,
+  "frames_per_render": 48,
+  "tests": 184,
+  "pass": 184,
+  "fail": 0,
+  "decoded_frames": 8832,
+  "boundary_checks": "source overwrite, invalid settings, short-source hold, freeze resume, atomic rejection, configurable inset passed",
+  "results": [
+    {
+      "id": "slow-push",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.733,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "slow-pull",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.752,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "detail-punch",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.041,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "context-reveal",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.483,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "pan-left",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 3.019,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "pan-right",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.945,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "tilt-up",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.256,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "tilt-down",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.26,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "diagonal-rostrum",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.879,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "ken-burns",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.505,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "breathing-camera",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.593,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "handheld-drift",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.197,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "impact-settle",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.451,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "whip-reframe",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.248,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "parallax-track",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.499,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "parallax-rise",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.155,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "parallax-dolly",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.071,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "parallax-orbit",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 0.098,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "parallax-pullback",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.084,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "rack-focus",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 0.328,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "hard-cut",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": true,
+      "max_adjacent_mean_abs_rgb": 26.883,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "match-geometry",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": true,
+      "max_adjacent_mean_abs_rgb": 26.883,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "match-action",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": true,
+      "max_adjacent_mean_abs_rgb": 26.883,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "match-color",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": true,
+      "max_adjacent_mean_abs_rgb": 26.883,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "exclusion-dissolve",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": true,
+      "max_adjacent_mean_abs_rgb": 1.737,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "light-leak-cut",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": true,
+      "max_adjacent_mean_abs_rgb": 23.351,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "warm-grade",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.195,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "cool-grade",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.193,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "monochrome",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.143,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "sepia",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.224,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "contrast",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.317,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "soft-highlight",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.163,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "shadow-lift",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.131,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "vignette",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.158,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "film-grain",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 6.414,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "light-leak-overlay",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.552,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "edge-fog",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.169,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "soft-focus",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.084,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "selective-focus",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.053,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "spotlight",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.016,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "halftone-print",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 0.983,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "detail-sharpen",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.634,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "letterbox",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.154,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "split-compare",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.148,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "reveal-compare",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.759,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "picture-in-picture",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.252,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "crop-detail",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.629,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "freeze-hold",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.192,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "slow-motion",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.192,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "speed-up",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.323,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "speed-ramp",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.192,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "reverse-replay",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.192,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "deadpan-punch",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 5.331,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "delayed-reveal",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 3.779,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "isolation-push",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.873,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "negative-space-expand",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 0.112,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "background-fallaway",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.108,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "selective-color",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.364,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "freeze-detail",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 5.441,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "awkward-hold",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.192,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "evidence-loupe",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.072,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "ink-highlight",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.192,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "registered-overlay",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.923,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "stepped-paper",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 0.411,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "redaction-peel",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.636,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "evidence-card-stack",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 0.229,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "smash-cut-irony",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": true,
+      "max_adjacent_mean_abs_rgb": 26.883,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "point-callout",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.192,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "leader-callout",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.192,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "evidence-link",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.192,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "route-trace",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.192,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "route-progress",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.18,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "polygon-highlight",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.157,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "region-bracket",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.157,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "measurement-span",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.192,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "tracked-crop",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 4.746,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "tracked-marker",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.221,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "tracked-privacy-blur",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 0.583,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "privacy-pixelate",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.014,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "silhouette-reveal",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.4,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "mask-focus",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.863,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "mask-outline",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.192,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "layered-depth-reveal",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 0.102,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "archival-matte",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 0.906,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "contact-sheet",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 0.0,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "side-by-side-fit",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 0.383,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "difference-inspection",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.455,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "comparison-flicker",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 27.048,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "temporal-echo",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 0.943,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "action-trail",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.199,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "horizon-level",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.972,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "document-scroll",
+      "size": [
+        320,
+        180
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 3.053,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "slow-push",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.759,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "slow-pull",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.73,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "detail-punch",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.976,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "context-reveal",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.412,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "pan-left",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.473,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "pan-right",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.41,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "tilt-up",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.793,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "tilt-down",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.786,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "diagonal-rostrum",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.785,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "ken-burns",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.255,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "breathing-camera",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.643,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "handheld-drift",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.09,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "impact-settle",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.278,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "whip-reframe",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.091,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "parallax-track",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.665,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "parallax-rise",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.051,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "parallax-dolly",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.335,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "parallax-orbit",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 0.127,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "parallax-pullback",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.359,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "rack-focus",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 0.299,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "hard-cut",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": true,
+      "max_adjacent_mean_abs_rgb": 26.986,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "match-geometry",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": true,
+      "max_adjacent_mean_abs_rgb": 26.986,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "match-action",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": true,
+      "max_adjacent_mean_abs_rgb": 26.986,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "match-color",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": true,
+      "max_adjacent_mean_abs_rgb": 26.986,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "exclusion-dissolve",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": true,
+      "max_adjacent_mean_abs_rgb": 1.89,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "light-leak-cut",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": true,
+      "max_adjacent_mean_abs_rgb": 23.411,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "warm-grade",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.241,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "cool-grade",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.24,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "monochrome",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.207,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "sepia",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.286,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "contrast",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.373,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "soft-highlight",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.212,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "shadow-lift",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.175,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "vignette",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.204,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "film-grain",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 6.52,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "light-leak-overlay",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.687,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "edge-fog",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.213,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "soft-focus",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.212,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "selective-focus",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.189,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "spotlight",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.064,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "halftone-print",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.008,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "detail-sharpen",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.7,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "letterbox",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.221,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "split-compare",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.17,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "reveal-compare",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.821,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "picture-in-picture",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.303,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "crop-detail",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.806,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "freeze-hold",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.239,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "slow-motion",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.239,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "speed-up",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.354,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "speed-ramp",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.239,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "reverse-replay",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.239,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "deadpan-punch",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 5.563,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "delayed-reveal",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 3.786,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "isolation-push",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.972,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "negative-space-expand",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 0.135,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "background-fallaway",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.92,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "selective-color",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.458,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "freeze-detail",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 5.73,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "awkward-hold",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.239,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "evidence-loupe",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.109,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "ink-highlight",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.239,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "registered-overlay",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.973,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "stepped-paper",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 0.396,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "redaction-peel",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.848,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "evidence-card-stack",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 0.233,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "smash-cut-irony",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": true,
+      "max_adjacent_mean_abs_rgb": 26.986,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "point-callout",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.31,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "leader-callout",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.239,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "evidence-link",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.239,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "route-trace",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.239,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "route-progress",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.223,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "polygon-highlight",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.253,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "region-bracket",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.175,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "measurement-span",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.239,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "tracked-crop",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 5.332,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "tracked-marker",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.265,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "tracked-privacy-blur",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 0.413,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "privacy-pixelate",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.034,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "silhouette-reveal",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.359,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "mask-focus",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.885,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "mask-outline",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.238,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "layered-depth-reveal",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 0.101,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "archival-matte",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.106,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "contact-sheet",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 0.0,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "side-by-side-fit",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 0.371,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "difference-inspection",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.557,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "comparison-flicker",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 27.103,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "temporal-echo",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 0.925,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "action-trail",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 1.243,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "horizon-level",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 2.113,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    },
+    {
+      "id": "document-scroll",
+      "size": [
+        180,
+        320
+      ],
+      "fps": 24,
+      "frames": 48,
+      "raw_endpoints": null,
+      "max_adjacent_mean_abs_rgb": 3.213,
+      "unexpected_black_edge_frames": 0,
+      "status": "pass"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "documentary-visual-effects",
+  "version": "1.3.0",
+  "description": "92 curated documentary visual effects, frame-audited at 24fps in landscape and portrait with hardened real-media inputs and atomic output.",
+  "author": {
+    "name": "Muhammad Uzair"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Documentary Visual Effects",
+    "shortDescription": "92 frame-tested documentary visual effects",
+    "longDescription": "Render restrained camera motion, real layered parallax, emotional and investigative effects, annotations and comparisons. Frame-audited at 24fps in 16:9 and 9:16; local Python/FFmpeg, safe source handling.",
+    "developerName": "Muhammad Uzair",
+    "category": "Productivity",
+    "capabilities": [
+      "Editorial micro-effects",
+      "Camera movement",
+      "Layered parallax",
+      "Evidence comparison",
+      "Motivated cuts",
+      "Explicit coordinate annotation",
+      "Source comparison",
+      "Supplied trajectory tracking"
+    ],
+    "defaultPrompt": [
+      "Select restrained visual effects for this documentary and render a short proof."
+    ]
+  }
+}
